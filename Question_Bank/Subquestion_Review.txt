@@ -1,0 +1,521 @@
+whole question fallback: 317
+unmatched answers: 199
+matched answers: 27
+segmented questions: 47
+
+2020_January_WBI11_Q1 — question labels unavailable
+2020_January_WBI11_Q2 — question labels unavailable
+2020_January_WBI11_Q3 — question labels unavailable
+2020_January_WBI11_Q4 — question labels unavailable
+2020_January_WBI11_Q5 — question labels unavailable
+2020_January_WBI11_Q6 — question labels unavailable
+2020_January_WBI11_Q7 — question labels unavailable
+2020_January_WBI11_Q8 — question labels unavailable
+2020_January_WBI12_Q1 — question labels unavailable
+2020_January_WBI12_Q2 — question labels unavailable
+2020_January_WBI12_Q3 — question labels unavailable
+2020_January_WBI12_Q4 — question labels unavailable
+2020_January_WBI12_Q5 — question labels unavailable
+2020_January_WBI12_Q6 — question labels unavailable
+2020_January_WBI12_Q7 — question labels unavailable
+2020_January_WBI12_Q8 — question labels unavailable
+2020_January_WBI13_Q1 — question labels unavailable
+2020_January_WBI13_Q2 — question labels unavailable
+2020_January_WBI13_Q3 — question labels unavailable
+2020_October_WBI11_Q1(a) — exact MS crop unavailable
+2020_October_WBI11_Q2(a) — exact MS crop unavailable
+2020_October_WBI11_Q2(b) — exact MS crop unavailable
+2020_October_WBI11_Q2(c) — exact MS crop unavailable
+2020_October_WBI11_Q2(d) — exact MS crop unavailable
+2020_October_WBI11_Q3(a)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q3(a)(iii) — exact MS crop unavailable
+2020_October_WBI11_Q3(a)(iv) — exact MS crop unavailable
+2020_October_WBI11_Q3(b) — exact MS crop unavailable
+2020_October_WBI11_Q4(a)(i) — exact MS crop unavailable
+2020_October_WBI11_Q4(b)(i) — exact MS crop unavailable
+2020_October_WBI11_Q4(b)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q5(a) — exact MS crop unavailable
+2020_October_WBI11_Q5(b)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q5(b)(iii) — exact MS crop unavailable
+2020_October_WBI11_Q5(c)(i) — exact MS crop unavailable
+2020_October_WBI11_Q5(c)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q6(a) — exact MS crop unavailable
+2020_October_WBI11_Q6(b)(i) — exact MS crop unavailable
+2020_October_WBI11_Q6(b)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q7(a) — exact MS crop unavailable
+2020_October_WBI11_Q7(c)(i) — exact MS crop unavailable
+2020_October_WBI11_Q7(c)(ii) — exact MS crop unavailable
+2020_October_WBI11_Q7(d) — exact MS crop unavailable
+2020_October_WBI11_Q8(a) — exact MS crop unavailable
+2020_October_WBI11_Q8(b) — exact MS crop unavailable
+2020_October_WBI11_Q8(c)(i) — exact MS crop unavailable
+2020_October_WBI11_Q8(c)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q1(a)(i) — exact MS crop unavailable
+2020_October_WBI12_Q1(a)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q1(a)(iii) — exact MS crop unavailable
+2020_October_WBI12_Q1(b) — exact MS crop unavailable
+2020_October_WBI12_Q2(a)(i) — exact MS crop unavailable
+2020_October_WBI12_Q2(a)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q2(b)(i) — exact MS crop unavailable
+2020_October_WBI12_Q2(b)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q2(b)(iii) — exact MS crop unavailable
+2020_October_WBI12_Q2(c)(i) — exact MS crop unavailable
+2020_October_WBI12_Q2(c)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q3(a) — exact MS crop unavailable
+2020_October_WBI12_Q3(b)(i) — exact MS crop unavailable
+2020_October_WBI12_Q3(b)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q4(a) — exact MS crop unavailable
+2020_October_WBI12_Q4(b) — exact MS crop unavailable
+2020_October_WBI12_Q4(c) — exact MS crop unavailable
+2020_October_WBI12_Q5(a)(i) — exact MS crop unavailable
+2020_October_WBI12_Q5(a)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q5(b) — exact MS crop unavailable
+2020_October_WBI12_Q5(c) — exact MS crop unavailable
+2020_October_WBI12_Q6(a) — exact MS crop unavailable
+2020_October_WBI12_Q6(b)(i) — exact MS crop unavailable
+2020_October_WBI12_Q6(b)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q7(a)(i) — exact MS crop unavailable
+2020_October_WBI12_Q7(a)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q7(b) — exact MS crop unavailable
+2020_October_WBI12_Q7(c) — exact MS crop unavailable
+2020_October_WBI12_Q7(d) — exact MS crop unavailable
+2020_October_WBI12_Q8(a)(i) — exact MS crop unavailable
+2020_October_WBI12_Q8(a)(ii) — exact MS crop unavailable
+2020_October_WBI12_Q8(b) — exact MS crop unavailable
+2020_October_WBI12_Q8(c) — exact MS crop unavailable
+2020_October_WBI12_Q8(d) — exact MS crop unavailable
+2020_October_WBI13_Q1(a) — exact MS crop unavailable
+2020_October_WBI13_Q1(b)(i) — exact MS crop unavailable
+2020_October_WBI13_Q1(b)(ii) — exact MS crop unavailable
+2020_October_WBI13_Q1(b)(iii) — exact MS crop unavailable
+2020_October_WBI13_Q1(c) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(i) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(ii) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(iii) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(iv) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(v) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(vi) — exact MS crop unavailable
+2020_October_WBI13_Q2(a)(vii) — exact MS crop unavailable
+2020_October_WBI13_Q2(b)(i) — exact MS crop unavailable
+2020_October_WBI13_Q2(b)(ii) — exact MS crop unavailable
+2020_October_WBI13_Q2(c) — exact MS crop unavailable
+2020_October_WBI13_Q3(a)(i) — exact MS crop unavailable
+2020_October_WBI13_Q3(a)(ii) — exact MS crop unavailable
+2020_October_WBI13_Q3(b)(i) — exact MS crop unavailable
+2020_October_WBI13_Q3(b)(ii) — exact MS crop unavailable
+2020_October_WBI13_Q3(b)(iii) — exact MS crop unavailable
+2020_October_WBI13_Q3(b)(iv) — exact MS crop unavailable
+2021_January_WBI11_Q1 — question labels unavailable
+2021_January_WBI11_Q2 — question labels unavailable
+2021_January_WBI11_Q3 — question labels unavailable
+2021_January_WBI11_Q4 — question labels unavailable
+2021_January_WBI11_Q5 — question labels unavailable
+2021_January_WBI11_Q6 — question labels unavailable
+2021_January_WBI11_Q7 — question labels unavailable
+2021_January_WBI11_Q8 — question labels unavailable
+2021_January_WBI12_Q1 — question labels unavailable
+2021_January_WBI12_Q2 — question labels unavailable
+2021_January_WBI12_Q3 — question labels unavailable
+2021_January_WBI12_Q4 — question labels unavailable
+2021_January_WBI12_Q5 — question labels unavailable
+2021_January_WBI12_Q6 — question labels unavailable
+2021_January_WBI12_Q7 — question labels unavailable
+2021_January_WBI12_Q8 — question labels unavailable
+2021_January_WBI13_Q1 — question labels unavailable
+2021_January_WBI13_Q2 — question labels unavailable
+2021_January_WBI13_Q3 — question labels unavailable
+2021_June_WBI11_Q1 — question labels unavailable
+2021_June_WBI11_Q2 — question labels unavailable
+2021_June_WBI11_Q3 — question labels unavailable
+2021_June_WBI11_Q4 — question labels unavailable
+2021_June_WBI11_Q5 — question labels unavailable
+2021_June_WBI11_Q6 — question labels unavailable
+2021_June_WBI11_Q7 — question labels unavailable
+2021_June_WBI11_Q8 — question labels unavailable
+2021_June_WBI12_Q1 — question labels unavailable
+2021_June_WBI12_Q2 — question labels unavailable
+2021_June_WBI12_Q3 — question labels unavailable
+2021_June_WBI12_Q4 — question labels unavailable
+2021_June_WBI12_Q5 — question labels unavailable
+2021_June_WBI12_Q6 — question labels unavailable
+2021_June_WBI12_Q7 — question labels unavailable
+2021_June_WBI12_Q8 — question labels unavailable
+2021_June_WBI13_Q1 — question labels unavailable
+2021_June_WBI13_Q2 — question labels unavailable
+2021_June_WBI13_Q3 — question labels unavailable
+2021_October_WBI11_Q1 — question labels unavailable
+2021_October_WBI11_Q2 — question labels unavailable
+2021_October_WBI11_Q3 — question labels unavailable
+2021_October_WBI11_Q4 — question labels unavailable
+2021_October_WBI11_Q5 — question labels unavailable
+2021_October_WBI11_Q6 — question labels unavailable
+2021_October_WBI11_Q7 — question labels unavailable
+2021_October_WBI11_Q8 — question labels unavailable
+2021_October_WBI12_Q1 — question labels unavailable
+2021_October_WBI12_Q2 — question labels unavailable
+2021_October_WBI12_Q3 — question labels unavailable
+2021_October_WBI12_Q4 — question labels unavailable
+2021_October_WBI12_Q5 — question labels unavailable
+2021_October_WBI12_Q6 — question labels unavailable
+2021_October_WBI12_Q7 — question labels unavailable
+2021_October_WBI12_Q8 — question labels unavailable
+2021_October_WBI13_Q1 — question labels unavailable
+2021_October_WBI13_Q2 — question labels unavailable
+2021_October_WBI13_Q3 — question labels unavailable
+2022_January_WBI11_Q1 — question labels unavailable
+2022_January_WBI11_Q2 — question labels unavailable
+2022_January_WBI11_Q3 — question labels unavailable
+2022_January_WBI11_Q4 — question labels unavailable
+2022_January_WBI11_Q5 — question labels unavailable
+2022_January_WBI11_Q6 — question labels unavailable
+2022_January_WBI11_Q7 — question labels unavailable
+2022_January_WBI11_Q8 — question labels unavailable
+2022_January_WBI12_Q1 — question labels unavailable
+2022_January_WBI12_Q2 — question labels unavailable
+2022_January_WBI12_Q3 — question labels unavailable
+2022_January_WBI12_Q4 — question labels unavailable
+2022_January_WBI12_Q5 — question labels unavailable
+2022_January_WBI12_Q6 — question labels unavailable
+2022_January_WBI12_Q7 — question labels unavailable
+2022_January_WBI12_Q8 — question labels unavailable
+2022_January_WBI12_Q9 — question labels unavailable
+2022_January_WBI13_Q1 — question labels unavailable
+2022_January_WBI13_Q2 — question labels unavailable
+2022_January_WBI13_Q3 — question labels unavailable
+2022_June_WBI11_Q1 — question labels unavailable
+2022_June_WBI11_Q2 — question labels unavailable
+2022_June_WBI11_Q3 — question labels unavailable
+2022_June_WBI11_Q4 — question labels unavailable
+2022_June_WBI11_Q5 — question labels unavailable
+2022_June_WBI11_Q6 — question labels unavailable
+2022_June_WBI11_Q7 — question labels unavailable
+2022_June_WBI11_Q8 — question labels unavailable
+2022_June_WBI12_Q1 — question labels unavailable
+2022_June_WBI12_Q2 — question labels unavailable
+2022_June_WBI12_Q3 — question labels unavailable
+2022_June_WBI12_Q4 — question labels unavailable
+2022_June_WBI12_Q5 — question labels unavailable
+2022_June_WBI12_Q6 — question labels unavailable
+2022_June_WBI12_Q7 — question labels unavailable
+2022_June_WBI12_Q8 — question labels unavailable
+2022_June_WBI13_Q1 — question labels unavailable
+2022_June_WBI13_Q2 — question labels unavailable
+2022_June_WBI13_Q3 — question labels unavailable
+2022_October_WBI11_Q1 — question labels unavailable
+2022_October_WBI11_Q2 — question labels unavailable
+2022_October_WBI11_Q3 — question labels unavailable
+2022_October_WBI11_Q4 — question labels unavailable
+2022_October_WBI11_Q5 — question labels unavailable
+2022_October_WBI11_Q6 — question labels unavailable
+2022_October_WBI11_Q7 — question labels unavailable
+2022_October_WBI11_Q8 — question labels unavailable
+2022_October_WBI12_Q1 — question labels unavailable
+2022_October_WBI12_Q2 — question labels unavailable
+2022_October_WBI12_Q3 — question labels unavailable
+2022_October_WBI12_Q4 — question labels unavailable
+2022_October_WBI12_Q5 — question labels unavailable
+2022_October_WBI12_Q6 — question labels unavailable
+2022_October_WBI12_Q7 — question labels unavailable
+2022_October_WBI12_Q8 — question labels unavailable
+2022_October_WBI13_Q1 — question labels unavailable
+2022_October_WBI13_Q2 — question labels unavailable
+2022_October_WBI13_Q3 — question labels unavailable
+2023_January_WBI11_Q1(a) — exact MS crop unavailable
+2023_January_WBI11_Q2(a) — exact MS crop unavailable
+2023_January_WBI11_Q2(b)(ii) — exact MS crop unavailable
+2023_January_WBI11_Q3(b) — exact MS crop unavailable
+2023_January_WBI11_Q4(a)(i) — exact MS crop unavailable
+2023_January_WBI11_Q4(a)(iii) — exact MS crop unavailable
+2023_January_WBI11_Q4(b)(ii) — exact MS crop unavailable
+2023_January_WBI11_Q5(b)(i) — exact MS crop unavailable
+2023_January_WBI11_Q5(b)(ii) — exact MS crop unavailable
+2023_January_WBI11_Q5(b)(iv) — exact MS crop unavailable
+2023_January_WBI11_Q6(a)(i) — exact MS crop unavailable
+2023_January_WBI11_Q6(a)(ii) — exact MS crop unavailable
+2023_January_WBI11_Q6(b)(i) — exact MS crop unavailable
+2023_January_WBI11_Q6(b)(iii) — exact MS crop unavailable
+2023_January_WBI11_Q7(a) — exact MS crop unavailable
+2023_January_WBI11_Q7(c)(i) — exact MS crop unavailable
+2023_January_WBI11_Q7(c)(ii) — exact MS crop unavailable
+2023_January_WBI11_Q7(c)(iii) — exact MS crop unavailable
+2023_January_WBI11_Q8(a) — exact MS crop unavailable
+2023_January_WBI11_Q8(b) — exact MS crop unavailable
+2023_January_WBI11_Q8(c)(i) — exact MS crop unavailable
+2023_January_WBI11_Q8(c)(ii) — exact MS crop unavailable
+2023_January_WBI12_Q1 — question labels unavailable
+2023_January_WBI12_Q2 — question labels unavailable
+2023_January_WBI12_Q3 — question labels unavailable
+2023_January_WBI12_Q4 — question labels unavailable
+2023_January_WBI12_Q5 — question labels unavailable
+2023_January_WBI12_Q6 — question labels unavailable
+2023_January_WBI12_Q7 — question labels unavailable
+2023_January_WBI12_Q8 — question labels unavailable
+2023_January_WBI13_Q1 — question labels unavailable
+2023_January_WBI13_Q2 — question labels unavailable
+2023_January_WBI13_Q3 — question labels unavailable
+2023_June_WBI11_Q1(a)(i) — exact MS crop unavailable
+2023_June_WBI11_Q1(a)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q1(a)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q1(b) — exact MS crop unavailable
+2023_June_WBI11_Q2(b) — exact MS crop unavailable
+2023_June_WBI11_Q2(c) — exact MS crop unavailable
+2023_June_WBI11_Q3(a)(i) — exact MS crop unavailable
+2023_June_WBI11_Q3(a)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q3(b)(i) — exact MS crop unavailable
+2023_June_WBI11_Q3(b)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q3(b)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q4(a)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q4(b) — exact MS crop unavailable
+2023_June_WBI11_Q5(a) — exact MS crop unavailable
+2023_June_WBI11_Q5(b) — exact MS crop unavailable
+2023_June_WBI11_Q5(c)(i) — exact MS crop unavailable
+2023_June_WBI11_Q5(c)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q5(c)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q5(c)(iv) — exact MS crop unavailable
+2023_June_WBI11_Q6(c) — exact MS crop unavailable
+2023_June_WBI11_Q6(d) — exact MS crop unavailable
+2023_June_WBI11_Q6(e)(i) — exact MS crop unavailable
+2023_June_WBI11_Q6(e)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q6(e)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q7(a) — exact MS crop unavailable
+2023_June_WBI11_Q7(b) — exact MS crop unavailable
+2023_June_WBI11_Q8(b) — exact MS crop unavailable
+2023_June_WBI11_Q8(c)(i) — exact MS crop unavailable
+2023_June_WBI11_Q8(c)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q8(c)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q9(a)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q9(b)(i) — exact MS crop unavailable
+2023_June_WBI11_Q9(b)(ii) — exact MS crop unavailable
+2023_June_WBI11_Q9(b)(iii) — exact MS crop unavailable
+2023_June_WBI11_Q9(b)(iv) — exact MS crop unavailable
+2023_June_WBI11_Q9(b)(v) — exact MS crop unavailable
+2023_June_WBI12_Q1 — question labels unavailable
+2023_June_WBI12_Q2 — question labels unavailable
+2023_June_WBI12_Q3 — question labels unavailable
+2023_June_WBI12_Q4 — question labels unavailable
+2023_June_WBI12_Q5 — question labels unavailable
+2023_June_WBI12_Q6 — question labels unavailable
+2023_June_WBI12_Q7 — question labels unavailable
+2023_June_WBI12_Q8 — question labels unavailable
+2023_June_WBI13_Q1 — question labels unavailable
+2023_June_WBI13_Q2 — question labels unavailable
+2023_June_WBI13_Q3 — question labels unavailable
+2023_October_WBI11_Q1 — question labels unavailable
+2023_October_WBI11_Q2 — question labels unavailable
+2023_October_WBI11_Q3 — question labels unavailable
+2023_October_WBI11_Q4 — question labels unavailable
+2023_October_WBI11_Q5 — question labels unavailable
+2023_October_WBI11_Q6 — question labels unavailable
+2023_October_WBI11_Q7 — question labels unavailable
+2023_October_WBI11_Q8 — question labels unavailable
+2023_October_WBI12_Q1 — question labels unavailable
+2023_October_WBI12_Q2 — question labels unavailable
+2023_October_WBI12_Q3 — question labels unavailable
+2023_October_WBI12_Q4 — question labels unavailable
+2023_October_WBI12_Q5 — question labels unavailable
+2023_October_WBI12_Q6 — question labels unavailable
+2023_October_WBI12_Q7 — question labels unavailable
+2023_October_WBI12_Q8 — question labels unavailable
+2023_October_WBI13_Q1 — question labels unavailable
+2023_October_WBI13_Q2 — question labels unavailable
+2023_October_WBI13_Q3 — question labels unavailable
+2024_January_WBI11_Q1 — question labels unavailable
+2024_January_WBI11_Q2 — question labels unavailable
+2024_January_WBI11_Q3 — question labels unavailable
+2024_January_WBI11_Q4 — question labels unavailable
+2024_January_WBI11_Q5 — question labels unavailable
+2024_January_WBI11_Q6 — question labels unavailable
+2024_January_WBI11_Q7 — question labels unavailable
+2024_January_WBI11_Q8 — question labels unavailable
+2024_January_WBI12_Q1(a) — exact MS crop unavailable
+2024_January_WBI12_Q1(b)(i) — exact MS crop unavailable
+2024_January_WBI12_Q1(b)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q1(c)(i) — exact MS crop unavailable
+2024_January_WBI12_Q1(c)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q2(a) — exact MS crop unavailable
+2024_January_WBI12_Q2(b)(i) — exact MS crop unavailable
+2024_January_WBI12_Q2(b)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q3(a)(i) — exact MS crop unavailable
+2024_January_WBI12_Q3(a)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q3(b) — exact MS crop unavailable
+2024_January_WBI12_Q3(c)(i) — exact MS crop unavailable
+2024_January_WBI12_Q3(c)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q4(a)(i) — exact MS crop unavailable
+2024_January_WBI12_Q4(a)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q4(b) — exact MS crop unavailable
+2024_January_WBI12_Q4(c) — exact MS crop unavailable
+2024_January_WBI12_Q5(a)(i) — exact MS crop unavailable
+2024_January_WBI12_Q5(a)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q5(b)(i) — exact MS crop unavailable
+2024_January_WBI12_Q5(b)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q5(b)(iii) — exact MS crop unavailable
+2024_January_WBI12_Q6(a) — exact MS crop unavailable
+2024_January_WBI12_Q6(b) — exact MS crop unavailable
+2024_January_WBI12_Q6(c)(i) — exact MS crop unavailable
+2024_January_WBI12_Q6(c)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q7(a)(i) — exact MS crop unavailable
+2024_January_WBI12_Q7(a)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q7(b)(i) — exact MS crop unavailable
+2024_January_WBI12_Q7(b)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q7(c)(i) — exact MS crop unavailable
+2024_January_WBI12_Q7(c)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q8(a)(i) — exact MS crop unavailable
+2024_January_WBI12_Q8(a)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q8(a)(iii) — exact MS crop unavailable
+2024_January_WBI12_Q8(b)(i) — exact MS crop unavailable
+2024_January_WBI12_Q8(b)(ii) — exact MS crop unavailable
+2024_January_WBI12_Q8(b)(iii) — exact MS crop unavailable
+2024_January_WBI13_Q1 — question labels unavailable
+2024_January_WBI13_Q2 — question labels unavailable
+2024_January_WBI13_Q3 — question labels unavailable
+2024_June_WBI11_Q1 — question labels unavailable
+2024_June_WBI11_Q2 — question labels unavailable
+2024_June_WBI11_Q3 — question labels unavailable
+2024_June_WBI11_Q4 — question labels unavailable
+2024_June_WBI11_Q5 — question labels unavailable
+2024_June_WBI11_Q6 — question labels unavailable
+2024_June_WBI11_Q7 — question labels unavailable
+2024_June_WBI11_Q8 — question labels unavailable
+2024_June_WBI12_Q1 — question labels unavailable
+2024_June_WBI12_Q2 — question labels unavailable
+2024_June_WBI12_Q3 — question labels unavailable
+2024_June_WBI12_Q4 — question labels unavailable
+2024_June_WBI12_Q5 — question labels unavailable
+2024_June_WBI12_Q6 — question labels unavailable
+2024_June_WBI12_Q7 — question labels unavailable
+2024_June_WBI12_Q8 — question labels unavailable
+2024_June_WBI13_Q1 — question labels unavailable
+2024_June_WBI13_Q2 — question labels unavailable
+2024_June_WBI13_Q3 — question labels unavailable
+2024_October_WBI11_Q1 — question labels unavailable
+2024_October_WBI11_Q2 — question labels unavailable
+2024_October_WBI11_Q3 — question labels unavailable
+2024_October_WBI11_Q4 — question labels unavailable
+2024_October_WBI11_Q5 — question labels unavailable
+2024_October_WBI11_Q6 — question labels unavailable
+2024_October_WBI11_Q7 — question labels unavailable
+2024_October_WBI11_Q8 — question labels unavailable
+2024_October_WBI12_Q1 — question labels unavailable
+2024_October_WBI12_Q2 — question labels unavailable
+2024_October_WBI12_Q3 — question labels unavailable
+2024_October_WBI12_Q4 — question labels unavailable
+2024_October_WBI12_Q5 — question labels unavailable
+2024_October_WBI12_Q6 — question labels unavailable
+2024_October_WBI12_Q7 — question labels unavailable
+2024_October_WBI12_Q8 — question labels unavailable
+2024_October_WBI13_Q1(a) — exact MS crop unavailable
+2024_October_WBI13_Q1(b)(i) — exact MS crop unavailable
+2024_October_WBI13_Q1(b)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q1(b)(iii) — exact MS crop unavailable
+2024_October_WBI13_Q1(b)(iv) — exact MS crop unavailable
+2024_October_WBI13_Q1(c)(i) — exact MS crop unavailable
+2024_October_WBI13_Q1(c)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q1(c)(iii) — exact MS crop unavailable
+2024_October_WBI13_Q2(a)(i) — exact MS crop unavailable
+2024_October_WBI13_Q2(a)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q2(b)(i) — exact MS crop unavailable
+2024_October_WBI13_Q2(b)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q2(b)(iii) — exact MS crop unavailable
+2024_October_WBI13_Q3(a)(i) — exact MS crop unavailable
+2024_October_WBI13_Q3(a)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q3(b)(i) — exact MS crop unavailable
+2024_October_WBI13_Q3(b)(ii) — exact MS crop unavailable
+2024_October_WBI13_Q3(b)(iii) — exact MS crop unavailable
+2024_October_WBI13_Q3(c)(i) — exact MS crop unavailable
+2024_October_WBI13_Q3(c)(ii) — exact MS crop unavailable
+2025_January_WBI11_Q1 — question labels unavailable
+2025_January_WBI11_Q2 — question labels unavailable
+2025_January_WBI11_Q3 — question labels unavailable
+2025_January_WBI11_Q4 — question labels unavailable
+2025_January_WBI11_Q5 — question labels unavailable
+2025_January_WBI11_Q6 — question labels unavailable
+2025_January_WBI11_Q7 — question labels unavailable
+2025_January_WBI11_Q8 — question labels unavailable
+2025_January_WBI12_Q1 — question labels unavailable
+2025_January_WBI12_Q2 — question labels unavailable
+2025_January_WBI12_Q3 — question labels unavailable
+2025_January_WBI12_Q4 — question labels unavailable
+2025_January_WBI12_Q5 — question labels unavailable
+2025_January_WBI12_Q6 — question labels unavailable
+2025_January_WBI12_Q7 — question labels unavailable
+2025_January_WBI12_Q8 — question labels unavailable
+2025_January_WBI13_Q1 — question labels unavailable
+2025_January_WBI13_Q2 — question labels unavailable
+2025_January_WBI13_Q3 — question labels unavailable
+2025_June_WBI11_Q1 — question labels unavailable
+2025_June_WBI11_Q2 — question labels unavailable
+2025_June_WBI11_Q3 — question labels unavailable
+2025_June_WBI11_Q4 — question labels unavailable
+2025_June_WBI11_Q5 — question labels unavailable
+2025_June_WBI11_Q6 — question labels unavailable
+2025_June_WBI11_Q7 — question labels unavailable
+2025_June_WBI11_Q8 — question labels unavailable
+2025_June_WBI12_Q1 — question labels unavailable
+2025_June_WBI12_Q2 — question labels unavailable
+2025_June_WBI12_Q3 — question labels unavailable
+2025_June_WBI12_Q4 — question labels unavailable
+2025_June_WBI12_Q5 — question labels unavailable
+2025_June_WBI12_Q6 — question labels unavailable
+2025_June_WBI12_Q7 — question labels unavailable
+2025_June_WBI12_Q8 — question labels unavailable
+2025_June_WBI13_Q1 — question labels unavailable
+2025_June_WBI13_Q2 — question labels unavailable
+2025_June_WBI13_Q3 — question labels unavailable
+2025_October_WBI11_Q1 — question labels unavailable
+2025_October_WBI11_Q2 — question labels unavailable
+2025_October_WBI11_Q3 — question labels unavailable
+2025_October_WBI11_Q4 — question labels unavailable
+2025_October_WBI11_Q5 — question labels unavailable
+2025_October_WBI11_Q6 — question labels unavailable
+2025_October_WBI11_Q7 — question labels unavailable
+2025_October_WBI11_Q8 — question labels unavailable
+2025_October_WBI12_Q1 — question labels unavailable
+2025_October_WBI12_Q2 — question labels unavailable
+2025_October_WBI12_Q3 — question labels unavailable
+2025_October_WBI12_Q4 — question labels unavailable
+2025_October_WBI12_Q5 — question labels unavailable
+2025_October_WBI12_Q6 — question labels unavailable
+2025_October_WBI12_Q7 — question labels unavailable
+2025_October_WBI12_Q8 — question labels unavailable
+2025_October_WBI13_Q1 — question labels unavailable
+2025_October_WBI13_Q2 — question labels unavailable
+2025_October_WBI13_Q3 — question labels unavailable
+2026_January_WBI11_Q1 — question labels unavailable
+2026_January_WBI11_Q2 — question labels unavailable
+2026_January_WBI11_Q3 — question labels unavailable
+2026_January_WBI11_Q4 — question labels unavailable
+2026_January_WBI11_Q5 — question labels unavailable
+2026_January_WBI11_Q6 — question labels unavailable
+2026_January_WBI11_Q7 — question labels unavailable
+2026_January_WBI11_Q8 — question labels unavailable
+2026_January_WBI11_Q9 — question labels unavailable
+2026_January_WBI12_Q1 — question labels unavailable
+2026_January_WBI12_Q2 — question labels unavailable
+2026_January_WBI12_Q3 — question labels unavailable
+2026_January_WBI12_Q4 — question labels unavailable
+2026_January_WBI12_Q5 — question labels unavailable
+2026_January_WBI12_Q6 — question labels unavailable
+2026_January_WBI12_Q7 — question labels unavailable
+2026_January_WBI12_Q8 — question labels unavailable
+2026_January_WBI13_Q1 — question labels unavailable
+2026_January_WBI13_Q2 — question labels unavailable
+2026_January_WBI13_Q3 — question labels unavailable
+2026_June_WBI11_Q1 — question labels unavailable
+2026_June_WBI11_Q2 — question labels unavailable
+2026_June_WBI11_Q3 — question labels unavailable
+2026_June_WBI11_Q4 — question labels unavailable
+2026_June_WBI11_Q5 — question labels unavailable
+2026_June_WBI11_Q6 — question labels unavailable
+2026_June_WBI11_Q7 — question labels unavailable
+2026_June_WBI11_Q8 — question labels unavailable
+2026_June_WBI12_Q1 — question labels unavailable
+2026_June_WBI12_Q2 — question labels unavailable
+2026_June_WBI12_Q3 — question labels unavailable
+2026_June_WBI12_Q4 — question labels unavailable
+2026_June_WBI12_Q5 — question labels unavailable
+2026_June_WBI12_Q6 — question labels unavailable
+2026_June_WBI12_Q7 — question labels unavailable
+2026_June_WBI12_Q8 — question labels unavailable
+2026_June_WBI13_Q1 — question labels unavailable
+2026_June_WBI13_Q2 — question labels unavailable
+2026_June_WBI13_Q3 — question labels unavailable

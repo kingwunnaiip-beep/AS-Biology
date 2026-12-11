@@ -1,0 +1,370 @@
+Dr King Wunna · Cropped MS report
+OCR pages: 561
+Needs review: 315
+Questions with crops: 49
+Cropped images: 149
+
+2020_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI12_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4, 5. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 6. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 7, 8. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q4 | detected table rows | Original MS crop(s) · PDF page(s) 9, 10. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q5 | detected table rows | Original MS crop(s) · PDF page(s) 11, 12. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 14, 15, 16, 17. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q7 | detected table rows | Original MS crop(s) · PDF page(s) 18, 19, 20. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI12_Q8 | detected table rows | Original MS crop(s) · PDF page(s) 21, 22, 23. Automatically detected answer rows; check for missed continuations.
+2020_January_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_October_WBI11_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 5, 6. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 6, 7. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q4 | detected table rows | Original MS crop(s) · PDF page(s) 8, 9, 10, 11. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q5 | detected table rows | Original MS crop(s) · PDF page(s) 11, 12, 13, 14. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 15, 16. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q7 | detected table rows | Original MS crop(s) · PDF page(s) 17, 18. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI11_Q8 | detected table rows | Original MS crop(s) · PDF page(s) 20, 21, 22, 23. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4, 5. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 6, 7, 8. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 9. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q4 | detected table rows | Original MS crop(s) · PDF page(s) 11. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q5 | detected table rows | Original MS crop(s) · PDF page(s) 13, 14. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 15, 16. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q7 | detected table rows | Original MS crop(s) · PDF page(s) 21. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI12_Q8 | detected table rows | Original MS crop(s) · PDF page(s) 23, 24. Automatically detected answer rows; check for missed continuations.
+2020_October_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2020_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_January_WBI13_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4, 5, 6, 7. Automatically detected answer rows; check for missed continuations.
+2021_January_WBI13_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 7, 8, 9. Automatically detected answer rows; check for missed continuations.
+2021_January_WBI13_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 11, 12, 13, 14, 15, 16. Automatically detected answer rows; check for missed continuations.
+2021_June_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI13_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 3. Automatically detected answer rows; check for missed continuations.
+2021_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2021_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI12_Q9 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2022_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI11_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 6. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 7. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q4 | detected table rows | Original MS crop(s) · PDF page(s) 8, 9, 10. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q5 | detected table rows | Original MS crop(s) · PDF page(s) 12, 14, 15. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 16, 18. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q7 | detected table rows | Original MS crop(s) · PDF page(s) 19, 20, 21, 22. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI11_Q8 | detected table rows | Original MS crop(s) · PDF page(s) 25, 26, 27. Automatically detected answer rows; check for missed continuations.
+2023_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI11_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 7, 8, 9. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 10, 11. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q3 | detected table rows | Original MS crop(s) · PDF page(s) 12, 13, 14. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q4 | detected table rows | Original MS crop(s) · PDF page(s) 15, 16, 17. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q5 | detected table rows | Original MS crop(s) · PDF page(s) 18, 19. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 23, 24, 25. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q7 | detected table rows | Original MS crop(s) · PDF page(s) 27, 28. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q8 | detected table rows | Original MS crop(s) · PDF page(s) 30, 31, 34. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI11_Q9 | detected table rows | Original MS crop(s) · PDF page(s) 35, 36, 37, 38. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_June_WBI13_Q2 | detected table rows | Original MS crop(s) · PDF page(s) 4. Automatically detected answer rows; check for missed continuations.
+2023_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2023_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI13_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 4. Automatically detected answer rows; check for missed continuations.
+2024_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2024_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q6 | detected table rows | Original MS crop(s) · PDF page(s) 8. Automatically detected answer rows; check for missed continuations.
+2025_June_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2025_October_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI11_Q9 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI13_Q1 | detected table rows | Original MS crop(s) · PDF page(s) 2. Automatically detected answer rows; check for missed continuations.
+2026_January_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_January_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI11_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q4 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q5 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q6 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q7 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI12_Q8 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI13_Q1 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI13_Q2 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
+2026_June_WBI13_Q3 | REVIEW | Automatic crop not found. Use the manual crop editor to select the exact answer. No whole-page fallback is displayed.
