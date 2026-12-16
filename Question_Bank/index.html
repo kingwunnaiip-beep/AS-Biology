@@ -94,9 +94,12 @@ body.presentation .kw-page-toolbar{display:none}
 .kw-pdf-toolbar label{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--navy)}
 .kw-pdf-toolbar select{min-height:28px;max-width:100%;padding:4px 8px;border:1px solid #cbd6e5;border-radius:8px;background:#fff;color:var(--ink)}
 .kw-pdf-status{color:#805b21}
-.kw-pdf-frame{display:block;width:100%;height:calc(100vh - 300px);min-height:420px;max-height:1100px;flex:1;border:1px solid #d5deea;border-radius:8px;background:#fff}
-.kw-answer-panel .kw-pdf-frame{height:auto;min-height:0;max-height:none}
-@media(max-height:700px){.kw-pdf-frame{height:calc(100vh - 210px);min-height:220px}}
+.kw-pdf-frame{display:block;width:100%;height:auto;min-height:0;max-height:none;flex:1;border:1px solid #d5deea;border-radius:8px;background:#fff}
+#detail:has(> .panels:not(.split) .kw-pdf-viewer){display:flex;flex-direction:column;height:100%;min-height:0}
+#detail:has(> .panels:not(.split) .kw-pdf-viewer) > :not(.panels){flex:0 0 auto}
+#detail:has(> .panels:not(.split) .kw-pdf-viewer) > .panels{flex:1 1 0;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch}
+#detail:has(> .panels:not(.split) .kw-pdf-viewer) > .footer{display:none}
+.panels:not(.split) > .panel:has(.kw-pdf-viewer){display:flex;flex-direction:column;min-height:0;overflow:hidden}
 </style>
 
 <style id="kw-independent-split-scroll">
